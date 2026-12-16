@@ -1,126 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080b12"><title>VOV — Your Case, Your Identity</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOV | جرابك بطريقتك</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#080b12;--surface:#111724;--surface2:#151e2d;--gold:#d8b878;--cyan:#79dce8;--text:#f5f5f2;--muted:#9ba8b8;--line:#ffffff14}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#28334270,transparent 35%),radial-gradient(ellipse at 0% 40%,#18313b55,transparent 34%),var(--bg);color:var(--text);font-family:Cairo,sans-serif}
-a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1200px,92%);margin:auto}
-header{position:sticky;top:0;z-index:20;background:#080b12d9;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brandmark{width:44px;height:44px;border-radius:16px 16px 16px 5px;display:grid;place-items:center;background:linear-gradient(145deg,#f0d49a,#a77d42);color:#111;font:900 18px Manrope;box-shadow:0 7px 25px #d8b87835}.brandname{font:900 29px Manrope;letter-spacing:4px;color:var(--gold)}.navlinks{display:flex;gap:27px;color:#c0c8d2;font-size:14px}.navlinks a:hover{color:var(--cyan)}
-.nav-cta,.btn{border:0;cursor:pointer;border-radius:15px;padding:12px 20px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:.25s}
-.nav-cta,.primary{background:linear-gradient(135deg,#f1d9a7,#c39a59);color:#15130f;box-shadow:0 10px 30px #c39a5930}.nav-cta:hover,.primary:hover{transform:translateY(-3px);box-shadow:0 14px 35px #c39a5950}
-.secondary{border:1px solid #ffffff25;background:#ffffff08;color:white}.secondary:hover{border-color:var(--cyan);color:var(--cyan)}
-svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.hero{display:grid;grid-template-columns:1fr .9fr;gap:40px;align-items:center;min-height:590px;padding:55px 0 65px}
-.kicker{color:var(--cyan);font:800 11px Manrope;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.22;margin:17px 0;font-weight:900}.hero h1 span{color:var(--gold)}.hero p{font-size:17px;line-height:2;color:#b3bfcd;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
-.visual{height:440px;position:relative;display:grid;place-items:center;perspective:1000px}.halo{position:absolute;width:340px;height:340px;border:1px solid #d8b87855;border-radius:50%;box-shadow:0 0 90px #d8b87815,inset 0 0 60px #d8b8780b}.halo:before,.halo:after{content:"";position:absolute;inset:25px;border:1px solid #79dce833;border-radius:50%}.halo:after{inset:-22px}
-.hero-case{width:205px;height:365px;border:7px solid #373d48;border-radius:39px;padding:8px;position:relative;z-index:2;transform:rotateY(-19deg) rotateZ(-8deg);background:linear-gradient(145deg,#c9a46b,#171b24 70%);box-shadow:25px 35px 65px #000b,0 0 40px #d8b87824;animation:float 5s ease-in-out infinite}
-.hero-case:before{content:"";position:absolute;top:9px;left:13px;width:60px;height:57px;border-radius:18px;background:#10131b;border:2px solid #5c6069;box-shadow:inset 0 0 0 5px #252a33}
-.hero-case:after{content:"VOV";position:absolute;bottom:55px;left:0;right:0;text-align:center;font:900 33px Manrope;letter-spacing:4px;color:#f4d9a5;text-shadow:0 4px 15px #000}
-@keyframes float{50%{transform:translateY(-14px) rotateY(-12deg) rotateZ(-5deg)}}
-.float-chip{position:absolute;background:#151e2de8;border:1px solid #ffffff20;border-radius:18px;padding:12px 16px;backdrop-filter:blur(15px);box-shadow:0 15px 35px #0007;font-size:13px}.chip-a{top:58px;right:0}.chip-b{bottom:45px;left:0;color:var(--gold)}
-.section{padding:58px 0}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:clamp(27px,4vw,42px);margin:9px 0}.section-head p{color:var(--muted);margin:0}
-.catalog-shell{background:linear-gradient(145deg,#121a27e8,#0c111b);border:1px solid #ffffff16;border-radius:30px;padding:25px;box-shadow:0 30px 80px #0005}
-.catalog-top{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:22px}.catalog-top h3{margin:0;font-size:21px}.count{color:var(--muted);font-size:12px;margin-top:3px}
-.select-wrap{position:relative;min-width:min(100%,310px)}.select-wrap select{width:100%;appearance:none;background:#0b111c;color:#f5f5f2;border:1px solid #ffffff25;border-radius:15px;padding:13px 16px 13px 42px;outline:none;cursor:pointer}.select-wrap:after{content:"⌄";position:absolute;left:15px;top:8px;color:var(--gold);font-size:22px;pointer-events:none}
-.category-strip{display:flex;gap:9px;overflow-x:auto;padding:4px 0 18px;scrollbar-width:thin}.cat-btn{white-space:nowrap;border:1px solid #ffffff1c;background:#ffffff06;color:#c8d0da;padding:9px 15px;border-radius:30px;cursor:pointer;font-size:12px}.cat-btn.active,.cat-btn:hover{background:#d8b87818;border-color:#d8b87899;color:var(--gold)}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product{background:linear-gradient(155deg,#1a2433,#101722);border:1px solid #ffffff13;border-radius:22px;padding:11px;transition:.3s;min-width:0}.product:hover{transform:translateY(-7px);border-color:#d8b87870;box-shadow:0 20px 45px #0008}
-.case-art{height:215px;border-radius:16px;display:grid;place-items:center;position:relative;overflow:hidden;background:var(--artbg);isolation:isolate}
-.case-art:before{content:"";position:absolute;width:185px;height:185px;border-radius:50%;background:#ffffff16;filter:blur(30px);top:-90px;right:-60px;z-index:-1}
-.case-mock{width:105px;height:178px;border:5px solid #555b66;border-radius:23px;background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:12px 17px 28px #0009;position:relative;transform:rotate(-9deg);display:grid;place-items:center;overflow:hidden}
-.case-mock:before{content:"";position:absolute;top:7px;left:7px;width:29px;height:29px;border-radius:9px;background:#111923;border:2px solid #aeb1b4;box-shadow:inset 0 0 0 3px #343b44}
-.case-mock:after{content:"";position:absolute;inset:43px 7px 7px;border:1px solid #ffffff30;border-radius:12px;background:repeating-linear-gradient(135deg,#ffffff0a 0 3px,transparent 3px 12px)}
-.art-symbol{font-size:42px;filter:drop-shadow(0 5px 8px #0008);z-index:1}.art-label{position:absolute;bottom:15px;color:#ffffffaa;font:800 9px Manrope;letter-spacing:2px}
-.product h4{font-size:14px;margin:12px 5px 2px}.product .sub{color:#9ba8b8;font-size:11px;margin:0 5px 11px}.product .btn{width:100%;padding:9px;border-radius:12px;font-size:12px}
-.pagination{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:24px;color:var(--muted);font-size:13px}.pagebtn{width:38px;height:38px;border-radius:13px;border:1px solid #ffffff22;background:#ffffff08;color:white;cursor:pointer}.pagebtn:disabled{opacity:.3;cursor:not-allowed}
-.custom{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center;background:linear-gradient(135deg,#172432,#111722);border:1px solid #79dce844;border-radius:30px;padding:35px;overflow:hidden;position:relative}.custom:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:#79dce810;filter:blur(40px);left:-100px;bottom:-180px;pointer-events:none}
-.custom h2{font-size:clamp(28px,4vw,42px);line-height:1.35;margin:10px 0}.custom p{color:#b5c1cd;line-height:2}.custom-visual{height:300px;display:grid;place-items:center;perspective:800px}.custom-phone{width:145px;height:255px;border:6px solid #444c58;border-radius:30px;background:linear-gradient(145deg,#9a7649,#182633 65%,#0c1119);transform:rotateY(20deg) rotateZ(10deg);box-shadow:20px 25px 45px #000b;display:grid;place-items:center;font:900 30px Manrope;letter-spacing:4px;color:#f5dba9;text-shadow:0 5px 15px #000}
-.form{display:grid;gap:12px}.form input,.form select,.form textarea{width:100%;background:#0a111b;border:1px solid #ffffff20;color:white;border-radius:13px;padding:13px 15px;outline:none}.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--cyan)}.form select option{background:#111722}.form textarea{min-height:95px;resize:vertical}
-.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.trust article{background:#ffffff07;border:1px solid #ffffff12;border-radius:17px;padding:18px;text-align:center}.trust svg{color:var(--gold);width:25px;height:25px}.trust b{display:block;margin:7px 0 2px}.trust small{color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:#8f9baa;font-size:13px;margin-top:60px}.footer-logo{font:900 26px Manrope;letter-spacing:4px;color:var(--gold)}
-.wa-float{position:fixed;left:20px;bottom:20px;width:57px;height:57px;border-radius:20px 20px 20px 7px;background:#1fbf70;color:white;display:grid;place-items:center;z-index:30;box-shadow:0 10px 30px #0008}.wa-float svg{width:27px;height:27px}
-@media(max-width:950px){.products{grid-template-columns:repeat(3,1fr)}.hero{grid-template-columns:1fr .8fr}.custom{grid-template-columns:1fr}.custom-visual{grid-row:1;height:220px}}
-@media(max-width:650px){nav{height:68px}.brandname{font-size:25px}.navlinks{display:none}.nav-cta{padding:10px 13px;font-size:12px}.hero{grid-template-columns:1fr;padding:25px 0 45px;gap:5px}.visual{grid-row:1;height:300px}.hero-case{width:155px;height:275px}.halo{width:250px;height:250px}.chip-a{top:25px}.chip-b{bottom:18px}.hero h1{font-size:43px}.hero p{font-size:15px}.section{padding:40px 0}.catalog-shell{padding:14px;border-radius:22px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.case-art{height:170px}.case-mock{width:87px;height:145px}.art-symbol{font-size:34px}.product{padding:8px;border-radius:17px}.product h4{font-size:12px}.product .sub{font-size:10px}.catalog-top{align-items:stretch}.select-wrap{width:100%}.custom{padding:20px;border-radius:22px}.trust{grid-template-columns:1fr}.hero-actions .btn{flex:1}.section-head p{font-size:13px}}
+:root{--bg:#080b12;--card:#111a27;--gold:#dfc18a;--cyan:#86dce5;--muted:#9eabba;--line:#ffffff18}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,#27344680,transparent 35%),var(--bg);color:#f6f5f0;font-family:Cairo,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1180px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080b12eF;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}nav{height:75px;display:flex;justify-content:space-between;align-items:center}.logo{font:900 31px Manrope;letter-spacing:4px;color:var(--gold)}.navlinks{display:flex;gap:24px;color:#c8d0da;font-size:14px}.btn{border:0;border-radius:14px;padding:12px 19px;font:800 14px Cairo;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.25s}.gold{background:linear-gradient(135deg,#f2dcae,#bd9658);color:#15130f}.outline{background:#ffffff08;border:1px solid #ffffff30;color:white}.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.hero{min-height:510px;display:grid;grid-template-columns:1fr .8fr;align-items:center;gap:30px;padding:55px 0}.kicker{color:var(--cyan);font:800 11px Manrope;letter-spacing:2px}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.2;margin:15px 0}.hero h1 span{color:var(--gold)}.hero p{color:#b7c1ce;line-height:2;max-width:550px}.hero-art{height:370px;display:grid;place-items:center;position:relative}.hero-art:before{content:"";position:absolute;width:300px;height:300px;border:1px solid #dfc18a66;border-radius:50%;box-shadow:0 0 80px #dfc18a20}.hero-art img{width:190px;height:310px;object-fit:cover;border:7px solid #434957;border-radius:35px;transform:rotate(-9deg);box-shadow:25px 35px 65px #000c;position:relative}
+.section{padding:45px 0}.heading{text-align:center;margin-bottom:25px}.heading h2{font-size:34px;margin:8px 0}.heading p{color:var(--muted);margin:0}
+.catalog{background:linear-gradient(145deg,#121c2a,#0d131e);border:1px solid var(--line);padding:22px;border-radius:26px}.catalog-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.catalog-head h3{margin:0}.select{background:#0b111b;color:#fff;border:1px solid #ffffff30;padding:12px 14px;border-radius:13px;min-width:240px}.chips{display:flex;gap:8px;overflow:auto;padding:18px 0}.chip{white-space:nowrap;background:#ffffff08;border:1px solid #ffffff22;color:#ddd;border-radius:25px;padding:8px 14px;cursor:pointer}.chip.active{border-color:var(--gold);color:var(--gold);background:#dfc18a15}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.product{background:#182333;border:1px solid #ffffff15;border-radius:20px;padding:11px;overflow:hidden;transition:.25s}.product:hover{transform:translateY(-5px);border-color:#dfc18a88}.product img{width:100%;height:260px;object-fit:cover;border-radius:14px;background:#222}.product h4{margin:11px 5px 1px}.product p{font-size:12px;color:var(--muted);margin:0 5px 12px}.product .btn{width:100%}.note{color:var(--muted);font-size:12px;line-height:1.8;margin-top:16px}
+.custom{display:grid;grid-template-columns:1fr 1fr;gap:25px;background:linear-gradient(135deg,#172636,#111722);border:1px solid #86dce544;border-radius:26px;padding:28px}.custom h2{font-size:34px;line-height:1.4}.custom p{color:#b7c1ce;line-height:2}.form{display:grid;gap:11px;align-content:center}.form input,.form select,.form textarea{background:#0a111b;border:1px solid #ffffff25;color:white;border-radius:12px;padding:13px;font:14px Cairo}.form textarea{min-height:90px}.form option{background:#111}
+footer{text-align:center;border-top:1px solid var(--line);padding:30px;color:var(--muted);font-size:13px;margin-top:50px}footer b{color:var(--gold)}.wa{position:fixed;left:18px;bottom:18px;background:#19bd70;color:white;width:58px;height:58px;border-radius:20px 20px 20px 7px;display:grid;place-items:center;font-size:27px;z-index:5;box-shadow:0 8px 30px #0008}
+@media(max-width:720px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:28px 0}.hero-art{grid-row:1;height:260px}.hero-art img{width:135px;height:225px}.hero-art:before{width:220px;height:220px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product img{height:185px}.catalog{padding:13px}.custom{grid-template-columns:1fr;padding:19px}.heading h2{font-size:27px}.product h4{font-size:13px}.product p{font-size:11px}.select{width:100%}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav>
-<a class="brand" href="#home"><span class="brandmark">V</span><span class="brandname">VOV</span></a>
-<div class="navlinks"><a href="#home">الرئيسية</a><a href="#catalog">التصميمات</a><a href="#custom">صمّم جرابك</a></div>
-<a class="nav-cta" href="#catalog">تصفّح الجرابات <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-</nav></div></header>
+<header><div class="wrap"><nav><a class="logo" href="#">VOV</a><div class="navlinks"><a href="#home">الرئيسية</a><a href="#catalog">التصميمات</a><a href="#custom">اطلب تصميمك</a></div><a class="btn gold" href="#catalog">تصفّح الجرابات ←</a></nav></div></header>
 <main>
-<section class="hero wrap" id="home">
-<div><div class="kicker">VOV CASE STUDIO · DESIGNED AROUND YOU</div><h1>خلي موبايلك<br><span>يحكي عنك.</span></h1>
-<p>150 تصميم متنوع بين الفخامة والفن والبساطة. اختار نوع الجراب من القائمة، اختار التصميم اللي عجبك، أو اطلب فكرتك الخاصة لأي نوع موبايل.</p>
-<div class="hero-actions"><a class="btn primary" href="#catalog">شوف الـ 150 تصميم <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn secondary" href="#custom">اطلب تصميمك الخاص</a></div></div>
-<div class="visual"><div class="halo"></div><div class="hero-case"></div><div class="float-chip chip-a">✦ 150 ستايل مختلف</div><div class="float-chip chip-b">VOV · YOUR STYLE</div></div>
-</section>
-<section class="section wrap" id="catalog">
-<div class="section-head"><div class="kicker">THE COLLECTION</div><h2>اختار جرابك من مجموعتنا</h2><p>اختار القسم من القائمة أو من التصنيفات، وكل تصميم له زر طلب مباشر.</p></div>
-<div class="catalog-shell">
-<div class="catalog-top"><div><h3 id="categoryTitle">كل التصميمات</h3><div class="count"><span id="totalCount">150</span> تصميم متاح</div></div>
-<div class="select-wrap"><select id="categorySelect" aria-label="اختار نوع الجراب"><option value="all">كل أنواع الجرابات — 150 تصميم</option></select></div></div>
-<div class="category-strip" id="categoryStrip"></div>
-<div class="products" id="products"></div>
-<div class="pagination"><button class="pagebtn" id="prev">‹</button><span id="pageInfo">صفحة 1 من 10</span><button class="pagebtn" id="next">›</button></div>
-</div>
-<div class="trust">
-<article><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4M11 18h2"/></svg><b>كل أنواع الموبايلات</b><small>اكتب موديل جهازك عند الطلب</small></article>
-<article><svg viewBox="0 0 24 24"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"/><path d="M19 16l1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2z"/></svg><b>تصميم حسب ذوقك</b><small>صور وأسماء وأفكار من اختيارك</small></article>
-<article><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg><b>طلب مباشر</b><small>تواصل معنا على واتساب</small></article>
-</div>
-</section>
-<section class="section wrap" id="custom">
-<div class="custom"><div><div class="kicker">MADE JUST FOR YOU</div><h2>مش لاقي التصميم اللي في خيالك؟<br><span style="color:var(--cyan)">إحنا نعملهولك.</span></h2><p>ابعتلنا فكرتك أو الصورة اللي بتحبها، واختار نوع موبايلك. هنكمل معاك التفاصيل على واتساب.</p><div class="custom-visual"><div class="custom-phone">VOV</div></div></div>
-<div class="form"><h3>اطلب تصميمك الخاص</h3><input id="customer" placeholder="اسمك" autocomplete="name"><input id="model" placeholder="نوع وموديل الموبايل — مثال: iPhone 15 Pro"><select id="customType"><option value="">نوع الجراب المفضل</option><option>جراب شفاف</option><option>جراب سيليكون</option><option>جراب حماية / هارد</option><option>جراب بصورة مخصصة</option><option>مش متأكد — رشحولي المناسب</option></select><textarea id="details" placeholder="وصف التصميم أو الصورة اللي عايزها..."></textarea><button class="btn primary" onclick="customOrder()">ابعث طلب التصميم على واتساب <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><small style="color:#9ba8b8;text-align:center">الطلب هيفتح واتساب برسالة جاهزة تقدر تعدّلها قبل الإرسال.</small></div>
-</div>
-</section>
+<section class="hero wrap" id="home"><div><div class="kicker">VOV CASE STUDIO</div><h1>جرابك.. <span>بطريقتك.</span></h1><p>اختار تصميم يعبر عنك، أو ابعت فكرتك وإحنا نساعدك تنفذها. بنستقبل طلبات الجرابات لمختلف أنواع وموديلات الموبايلات.</p><a class="btn gold" href="#catalog">شوف التصميمات ←</a> <a class="btn outline" href="#custom">اطلب تصميمك</a></div><div class="hero-art"><img src="https://i.etsystatic.com/53875695/r/il/37c45e/8003539407/il_794xN.8003539407_fas6.jpg" alt="جراب رخام أسود بخطوط ذهبية"></div></section>
+<section class="section wrap" id="catalog"><div class="heading"><div class="kicker">REAL PRODUCT PHOTOS</div><h2>اختار التصميم اللي عجبك</h2><p>صور منتجات فعلية من صفحات بيع وتصميم جرابات على الإنترنت.</p></div>
+<div class="catalog"><div class="catalog-head"><div><h3 id="catTitle">كل الصور المتاحة</h3><small style="color:var(--muted)">معاينات حقيقية — اختار واطلب</small></div><select class="select" id="category"><option value="all">كل الأنواع</option><option value="luxury">فخامة ورخام</option><option value="anime">أنمي وشخصيات</option><option value="pastel">كيوت وباستيل</option><option value="cars">عربيات</option><option value="nature">طبيعة وفضاء</option></select></div>
+<div class="chips"><button class="chip active" data-cat="all">الكل</button><button class="chip" data-cat="luxury">فخامة ورخام</button><button class="chip" data-cat="anime">أنمي وشخصيات</button><button class="chip" data-cat="pastel">كيوت وباستيل</button><button class="chip" data-cat="cars">عربيات</button><button class="chip" data-cat="nature">طبيعة وفضاء</button></div>
+<div class="grid" id="products"></div>
+<p class="note">تنبيه: الصور المعروضة أمثلة مرجعية من صفحات خارجية وليست إثباتًا لتوفر المنتج أو امتلاك VOV لحقوق الصور. يُفضّل استبدالها بصور المنتجات التي تملكها أو صور مرخّصة قبل النشر التجاري.</p>
+</div></section>
+<section class="section wrap" id="custom"><div class="custom"><div><div class="kicker">CUSTOM MADE FOR YOU</div><h2>عندك فكرة مختلفة؟<br><span style="color:var(--cyan)">خلّيها جرابك.</span></h2><p>ابعتلنا نوع موبايلك، ونوع الجراب، ووصف التصميم أو الصورة اللي نفسك فيها. هنكمل معاك على واتساب.</p></div><div class="form"><input id="name" placeholder="اسمك"><input id="model" placeholder="نوع وموديل الموبايل"><select id="type"><option value="">نوع الجراب</option><option>شفاف</option><option>سيليكون</option><option>حماية / هارد</option><option>جراب بصورة مخصصة</option><option>محتاج ترشيح</option></select><textarea id="details" placeholder="وصف التصميم اللي في بالك..."></textarea><button class="btn gold" onclick="customOrder()">اطلب تصميمك عبر واتساب ←</button></div></div></section>
 </main>
-<footer><div class="wrap"><div class="footer-logo">VOV</div><p>جرابك.. بطريقتك. Your Style, Your Case.</p><p>Created by <b style="color:var(--gold)">Hisham Walid</b> · © 2026</p></div></footer>
-<a class="wa-float" href="https://wa.me/201016946303?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20VOV%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%A8%D8%A7%D8%AA" target="_blank" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/><path d="M9 9c.5 2 2 3.5 4 4l1-1 2 1c-.3 1.5-1.5 2-3 1.5-3-1-5-3-6-6-.5-1.5 0-2.7 1.5-3l1 2-1 1.5z"/></svg></a>
+<footer><div class="logo">VOV</div><p>جرابك.. بطريقتك.</p><p>Created by <b>Hisham Walid</b> · © 2026</p></footer>
+<a class="wa" href="https://wa.me/201016946303?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20VOV%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%A8%D8%A7%D8%AA" target="_blank" aria-label="واتساب">☏</a>
 <script>
-const phone='201016946303';
-const categories=[
- {id:'luxury',name:'فخامة وذهبي',icon:'✧',names:['Black Gold','Royal Marble','Golden Vein','Luxury Noir','Gold Dust','Black Velvet','Royal Crown','Champagne Glow','Onyx Gold','Midnight Gold','Golden Smoke','Elite Pattern','Dark Palace','Gold Line','Prestige'] ,colors:['#16151b','#b18b50'],bg:'linear-gradient(145deg,#29221c,#0d1119)'},
- {id:'marble',name:'رخام وأحجار',icon:'◈',names:['White Marble','Black Marble','Ocean Marble','Rose Marble','Silver Stone','Emerald Stone','Cloud Marble','Sandstone','Blue Quartz','Dark Granite','Pearl Stone','Amethyst','Copper Marble','Grey Veins','Crystal Rock'],colors:['#e5e1d9','#6f747b'],bg:'linear-gradient(145deg,#424b58,#151b26)'},
- {id:'anime',name:'أنمي وشخصيات',icon:'✦',names:['Anime Spirit','Manga Panel','Ninja Shadow','Samurai Soul','Kawaii Star','Hero Mode','Moon Warrior','Anime Eyes','Chibi World','Dragon Energy','Dark Manga','Dream Senpai','Neon Hero','Spirit Bloom','Otaku Art'],colors:['#dd5d83','#332d5c'],bg:'linear-gradient(145deg,#58334f,#172034)'},
- {id:'gaming',name:'جيمينج',icon:'⌘',names:['Game On','Cyber Player','Neon Grid','Pixel World','Level Up','Retro Arcade','Digital Storm','RGB Pulse','Controller Art','Glitch Mode','Cyber Skull','8 Bit Dream','Pro Gamer','Dark Console','Victory Screen'],colors:['#18a7a1','#171c36'],bg:'linear-gradient(145deg,#173b47,#101326)'},
- {id:'nature',name:'طبيعة وفضاء',icon:'☾',names:['Milky Way','Moon Light','Aurora Sky','Blue Planet','Wild Forest','Desert Dune','Ocean Wave','Star Dust','Sunset Glow','Mountain Soul','Galaxy Dust','Cosmic Bloom','Deep Space','Northern Light','Solar Eclipse'],colors:['#286f87','#111d38'],bg:'linear-gradient(145deg,#1a4055,#10152a)'},
- {id:'minimal',name:'مينيمال وهادئ',icon:'○',names:['Pure White','Soft Beige','Clean Black','Sage Green','Dusty Blue','Cream Tone','Matte Sand','Soft Lilac','Stone Grey','Minimal Line','Calm Mood','Nude Touch','Pastel Sky','Mono Form','Quiet Luxury'],colors:['#d6c9b4','#827b72'],bg:'linear-gradient(145deg,#51545a,#1a202a)'},
- {id:'cute',name:'كيوت وباستيل',icon:'♡',names:['Pink Cloud','Cute Bear','Cherry Pop','Little Daisy','Sweet Peach','Pastel Heart','Cloud Nine','Pink Ribbon','Happy Bunny','Strawberry Milk','Tiny Stars','Soft Kitty','Dreamy Bow','Candy Pop','Lavender Love'],colors:['#f5a9c1','#a28ac5'],bg:'linear-gradient(145deg,#63465f,#28223b)'},
- {id:'cars',name:'عربيات وسرعة',icon:'➤',names:['Supercar Red','Carbon Fiber','Street Racer','Midnight Drive','Turbo Spirit','Racing Line','Track Legend','Chrome Wheels','Speed Motion','Classic Garage','Drift King','Black Edition','Road Trip','Motorsport','Velocity'],colors:['#d6473e','#20232c'],bg:'linear-gradient(145deg,#522b31,#141923)'},
- {id:'abstract',name:'فن وتجريدي',icon:'✺',names:['Liquid Art','Color Splash','Fluid Motion','Neon Abstract','Brush Stroke','Modern Wave','Ink Flow','Geometry','Dream Shapes','Pop Art','Color Theory','Paint Storm','Digital Bloom','Optical Illusion','Art Space'],colors:['#d85d9a','#335c85'],bg:'linear-gradient(145deg,#51334f,#1a2739)'},
- {id:'personal',name:'اسمك وصورتك',icon:'✎',names:['Your Name','Photo Memory','Initial Design','Couple Moment','Pet Portrait','Signature Case','Best Friends','Memory Frame','Custom Quote','Personal Story','Your Logo','Date To Remember','Monogram','Favorite Photo','Made For You'],colors:['#c6a36c','#273244'],bg:'linear-gradient(145deg,#4b4034,#182333)'}
+const products=[
+{n:'Black Gold Marble',c:'luxury',label:'رخام أسود بخطوط ذهبية',img:'https://i.etsystatic.com/53875695/r/il/37c45e/8003539407/il_794xN.8003539407_fas6.jpg'},
+{n:'Northern Lights',c:'nature',label:'شفق قطبي وسماء ليلية',img:'https://i.etsystatic.com/46450087/r/il/87893f/6624288008/il_1080xN.6624288008_qwil.jpg'},
+{n:'Jujutsu Kaisen',c:'anime',label:'تصميم أنمي أسود',img:'https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2024/01/jujutsu-kaisen-casetify-collection-release-info-001.jpg?cbr=1&q=90'},
+{n:'Pastel Collection',c:'pastel',label:'ألوان باستيل ناعمة',img:'https://baseec-img-mng.akamaized.net/images/item/origin/98e51509db1194d7a661afa151b9693a.jpg?imformat=generic'},
+{n:'Mitsubishi Evo X',c:'cars',label:'عشاق السيارات والسرعة',img:'https://tunerlifestyle.com/cdn/shop/files/mitsubishi-lancer-evolution-x-phone-case-iphone-16-pro-max-2.jpg?v=1738187962&width=2048'},
+{n:'Shinobu Butterfly',c:'anime',label:'أنمي وفراشات',img:'https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e4ae2b539de4458e8dc8acc358961df3~tplv-fhlh96nyum-resize-webp%3A800%3A800.webp?dr=12190&from=2378011839&idc=useast5&ps=933b5bde&shcp=e1be8f53&shp=8dbd94bf&t=555f072d'},
+{n:'Floral Night',c:'nature',label:'منظر ليلي وزهور مضيئة',img:'https://i.etsystatic.com/51410282/r/il/f651a9/6498620708/il_1080xN.6498620708_cuwe.jpg'}
 ];
-const symbols=['✦','✧','◈','❖','☾','✺','♡','✿','⚡','♛','☼','✷','◇','∞','V'];
-let designs=[],active='all',page=1,perPage=12;
-categories.forEach((cat,ci)=>cat.names.forEach((name,i)=>designs.push({id:designs.length+1,cat:cat.id,category:cat.name,name,colors:[cat.colors[0],i%3===0?cat.colors[1]:shade(cat.colors[1],i*7)],bg:cat.bg,symbol:symbols[(i+ci)%symbols.length],number:String(designs.length+1).padStart(3,'0')})));
-function shade(hex,amt){let c=hex.replace('#','');let n=parseInt(c,16);let r=Math.min(255,Math.max(0,(n>>16)+amt)),g=Math.min(255,Math.max(0,((n>>8)&255)+amt)),b=Math.min(255,Math.max(0,(n&255)+amt));return '#'+(1<<24|r<<16|g<<8|b).toString(16).slice(1)}
-const strip=document.getElementById('categoryStrip'),select=document.getElementById('categorySelect');
-categories.forEach(c=>{let opt=document.createElement('option');opt.value=c.id;opt.textContent=c.name+' — 15 تصميم';select.appendChild(opt);let b=document.createElement('button');b.className='cat-btn';b.dataset.cat=c.id;b.textContent=c.icon+' '+c.name;b.onclick=()=>choose(c.id);strip.appendChild(b)});
-function choose(id){active=id;page=1;select.value=id;render()}
-select.onchange=()=>choose(select.value);
-function render(){
- let filtered=active==='all'?designs:designs.filter(d=>d.cat===active);
- let pages=Math.max(1,Math.ceil(filtered.length/perPage));if(page>pages)page=pages;
- document.getElementById('categoryTitle').textContent=active==='all'?'كل التصميمات':categories.find(c=>c.id===active).name;
- document.getElementById('totalCount').textContent=filtered.length;
- document.getElementById('pageInfo').textContent='صفحة '+page+' من '+pages;
- document.getElementById('prev').disabled=page===1;document.getElementById('next').disabled=page===pages;
- document.querySelectorAll('.cat-btn').forEach(b=>b.classList.toggle('active',b.dataset.cat===active));
- let start=(page-1)*perPage;
- document.getElementById('products').innerHTML=filtered.slice(start,start+perPage).map(d=>`<article class="product"><div class="case-art" style="--artbg:${d.bg};--c1:${d.colors[0]};--c2:${d.colors[1]}"><div class="case-mock"><span class="art-symbol">${d.symbol}</span></div><span class="art-label">VOV · ${d.number}</span></div><h4>${d.name}</h4><div class="sub">${d.category} · تصميم رقم ${d.number}</div><button class="btn primary" onclick="orderDesign('${d.name.replace(/'/g,"\\'")}', '${d.number}')">اطلب التصميم <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></article>`).join('');
-}
-document.getElementById('prev').onclick=()=>{if(page>1){page--;render();document.getElementById('catalog').scrollIntoView({behavior:'smooth'})}};
-document.getElementById('next').onclick=()=>{page++;render();document.getElementById('catalog').scrollIntoView({behavior:'smooth'})};
-function sendWA(msg){window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(msg),'_blank')}
-function orderDesign(name,num){sendWA('أهلاً VOV 👋\nعايز أطلب التصميم: '+name+' (رقم '+num+')\nنوع وموديل الموبايل: \nنوع الجراب: \nالاسم: \nممكن تفاصيل السعر والتوافر؟')}
-function customOrder(){let name=document.getElementById('customer').value.trim(),model=document.getElementById('model').value.trim(),type=document.getElementById('customType').value,details=document.getElementById('details').value.trim();if(!name||!model){alert('اكتب اسمك ونوع وموديل الموبايل عشان نكمل الطلب.');return}sendWA('أهلاً VOV ✨\nعايز أطلب تصميم جراب مخصوص.\nالاسم: '+name+'\nنوع الموبايل: '+model+'\nنوع الجراب: '+(type||'محتاج ترشيح')+'\nتفاصيل التصميم: '+(details||'هشرحها لكم على واتساب')+'\nمستني أعرف التفاصيل والتكلفة ❤️')}
+const catNames={luxury:'فخامة ورخام',anime:'أنمي وشخصيات',pastel:'كيوت وباستيل',cars:'عربيات',nature:'طبيعة وفضاء'};
+function render(){let c=document.getElementById('category').value;let items=products.filter(p=>c==='all'||p.c===c);document.getElementById('catTitle').textContent=c==='all'?'كل الصور المتاحة':catNames[c];document.getElementById('products').innerHTML=items.map(p=>`<article class="product"><img loading="lazy" src="${p.img}" alt="${p.n}"><h4>${p.n}</h4><p>${p.label}</p><button class="btn gold" onclick="order('${p.n}')">اطلب التصميم ←</button></article>`).join('')}
+document.getElementById('category').onchange=()=>{document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.cat===document.getElementById('category').value));render()};
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.getElementById('category').value=b.dataset.cat;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===b));render()});
+function wa(t){window.open('https://wa.me/201016946303?text='+encodeURIComponent(t),'_blank')}
+function order(n){wa('أهلاً VOV 👋\nعايز أطلب التصميم: '+n+'\nنوع وموديل الموبايل:\nالاسم:\nممكن تفاصيل السعر والتوافر؟')}
+function customOrder(){let n=document.getElementById('name').value.trim(),m=document.getElementById('model').value.trim(),t=document.getElementById('type').value,d=document.getElementById('details').value.trim();if(!n||!m){alert('اكتب اسمك ونوع وموديل الموبايل.');return}wa('أهلاً VOV ✨\nعايز أطلب تصميم مخصص.\nالاسم: '+n+'\nالموبايل: '+m+'\nنوع الجراب: '+(t||'غير محدد')+'\nتفاصيل التصميم: '+(d||'هشرحها على واتساب'))}
 render();
-</script>
-</body></html>
+</script></body></html>
